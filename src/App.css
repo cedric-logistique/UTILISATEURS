@@ -1,0 +1,59 @@
+.App {
+  text-align: center;
+  font-family: "Segoe UI", Arial, sans-serif;
+  padding: 20px;
+}
+
+.user-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.user-card {
+  width: 220px;
+  background:white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.user-card:hover {
+  transform: scale(1.03);
+}
+
+.user-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+button {
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.details {
+  margin-top: 10px;
+  text-align: left;
+  font-size: 0.9em;
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
